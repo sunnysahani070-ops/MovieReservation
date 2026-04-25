@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browse Movies — CineBook</title>
+  <meta name="description" content="Browse all movies, filter by genre, actor, or date and find your next cinema experience." />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container flex-between">
+    <a href="/" class="nav-logo">🎬 CineBook</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/movies.html" class="active">Movies</a>
+    </div>
+    <div class="nav-auth flex gap-1" id="nav-auth"></div>
+  </div>
+</nav>
+
+<div style="padding-top:68px"></div>
+
+<div class="container section">
+  <h1 style="margin-bottom:2rem">All Movies</h1>
+
+  <!-- Filters -->
+  <div class="search-section" style="margin-bottom:2rem">
+    <div class="search-row">
+      <div class="search-field" style="flex:2">
+        <label>Search</label>
+        <input class="input" id="f-search" placeholder="Title…" />
+      </div>
+      <div class="search-field">
+        <label>Genre</label>
+        <select class="select" id="f-genre"><option value="">All Genres</option></select>
+      </div>
+      <div class="search-field">
+        <label>Actor</label>
+        <input class="input" id="f-actor" placeholder="Actor name…" />
+      </div>
+      <div class="search-field">
+        <label>Date</label>
+        <input class="input" type="date" id="f-date" />
+      </div>
+      <button class="btn btn-primary" id="f-btn">Filter</button>
+      <button class="btn btn-outline" id="f-clear">Clear</button>
+    </div>
+  </div>
+
+  <!-- Genre chips -->
+  <div class="filter-bar" id="genre-chips"></div>
+
+  <!-- Grid -->
+  <div class="grid-3" id="movies-grid">
+    <div class="loading-center"><div class="loader"></div></div>
+  </div>
+
+  <!-- Pagination -->
+  <div class="flex-center gap-2 mt-3" id="pagination"></div>
+</div>
+
+<footer class="footer"><div class="container"><p>🎬 CineBook &copy; 2024</p></div></footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/movies.js"></script>
+</body>
+</html>

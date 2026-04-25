@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Movie — CineBook</title>
+  <meta name="description" id="page-desc" content="View movie details, schedules and book tickets." />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container flex-between">
+    <a href="/" class="nav-logo">🎬 CineBook</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/movies.html">Movies</a>
+    </div>
+    <div class="nav-auth flex gap-1" id="nav-auth"></div>
+  </div>
+</nav>
+
+<!-- Hero loaded by JS -->
+<div id="detail-hero"></div>
+
+<div class="container section">
+  <div style="display:grid;grid-template-columns:1fr 340px;gap:2.5rem;align-items:start" id="detail-layout">
+    <!-- Left col -->
+    <div>
+      <h2 style="margin-bottom:1rem">About</h2>
+      <p id="movie-desc" class="text-muted" style="line-height:1.8;margin-bottom:2rem"></p>
+
+      <h2 style="margin-bottom:1rem">Cast</h2>
+      <div class="flex gap-2" id="cast-list" style="flex-wrap:wrap;margin-bottom:2rem"></div>
+
+      <h2 style="margin-bottom:1rem">Pick a Showtime</h2>
+
+      <!-- Date tabs -->
+      <div class="flex gap-1 mb-2" id="date-tabs" style="flex-wrap:wrap"></div>
+
+      <!-- Schedule grid -->
+      <div class="schedule-grid" id="schedule-grid">
+        <div class="loading-center"><div class="loader"></div></div>
+      </div>
+    </div>
+
+    <!-- Right col — sticky summary -->
+    <div>
+      <div class="booking-summary" id="booking-side">
+        <h3>Your Selection</h3>
+        <p class="text-muted" style="font-size:.9rem">Choose a showtime to continue.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer"><div class="container"><p>🎬 CineBook &copy; 2024</p></div></footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/movie-detail.js"></script>
+</body>
+</html>

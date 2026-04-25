@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Tickets — CineBook</title>
+  <meta name="description" content="View and manage your movie reservations." />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container flex-between">
+    <a href="/" class="nav-logo">🎬 CineBook</a>
+    <div class="nav-links"><a href="/">Home</a><a href="/movies.html">Movies</a></div>
+    <div class="nav-auth flex gap-1" id="nav-auth"></div>
+  </div>
+</nav>
+
+<div style="padding-top:68px"></div>
+
+<div class="container section">
+  <div class="flex-between mb-3">
+    <h1>My Tickets</h1>
+    <span class="text-muted" id="user-greeting"></span>
+  </div>
+
+  <div id="reservations-list">
+    <div class="loading-center"><div class="loader"></div></div>
+  </div>
+</div>
+
+<footer class="footer"><div class="container"><p>🎬 CineBook &copy; 2024</p></div></footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/profile.js"></script>
+</body>
+</html>

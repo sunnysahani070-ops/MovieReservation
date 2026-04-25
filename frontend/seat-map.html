@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Choose Seats — CineBook</title>
+  <meta name="description" content="Pick your preferred seats for the movie showing." />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container flex-between">
+    <a href="/" class="nav-logo">🎬 CineBook</a>
+    <div class="nav-links"><a href="/">Home</a><a href="/movies.html">Movies</a></div>
+    <div class="nav-auth flex gap-1" id="nav-auth"></div>
+  </div>
+</nav>
+
+<div style="padding-top:68px"></div>
+
+<div class="container section">
+  <div id="show-info" style="margin-bottom:2rem">
+    <div class="loading-center"><div class="loader"></div></div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 300px;gap:2rem;align-items:start">
+    <!-- Seat Map -->
+    <div>
+      <div class="screen-label">🎬 SCREEN — ALL EYES THIS WAY</div>
+
+      <div class="seat-legend">
+        <div class="legend-item"><div class="legend-dot" style="background:rgba(74,144,217,.4)"></div> Standard</div>
+        <div class="legend-item"><div class="legend-dot" style="background:rgba(123,97,255,.4)"></div> Premium (+25%)</div>
+        <div class="legend-item"><div class="legend-dot" style="background:rgba(244,162,97,.4)"></div> VIP (+50%)</div>
+        <div class="legend-item"><div class="legend-dot" style="background:rgba(255,255,255,.08)"></div> Booked</div>
+        <div class="legend-item"><div class="legend-dot" style="background:var(--accent)"></div> Selected</div>
+      </div>
+
+      <div class="seat-map-container" id="seat-map">
+        <div class="loading-center"><div class="loader"></div></div>
+      </div>
+    </div>
+
+    <!-- Booking Summary -->
+    <div class="booking-summary" style="top:90px">
+      <h3>Your Seats</h3>
+      <div id="selected-list" style="margin:1rem 0;min-height:80px">
+        <p class="text-muted" style="font-size:.85rem">No seats selected.</p>
+      </div>
+      <div class="divider"></div>
+      <div class="summary-row">
+        <span class="label">Subtotal</span>
+        <span class="summary-total" id="total-price">$0.00</span>
+      </div>
+      <button class="btn btn-gold w-full mt-2" id="proceed-btn" disabled>
+        Proceed to Payment →
+      </button>
+      <p class="text-muted mt-1" style="font-size:.78rem;text-align:center">You can select up to 8 seats</p>
+    </div>
+  </div>
+</div>
+
+<footer class="footer"><div class="container"><p>🎬 CineBook &copy; 2024</p></div></footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/seat-map.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineBook — Book Movie Tickets Online</title>
+  <meta name="description" content="Browse and book movie tickets with CineBook. Real-time seat selection, instant confirmation, and easy payment." />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+  <div class="container flex-between">
+    <a href="/" class="nav-logo">🎬 CineBook</a>
+    <div class="nav-links">
+      <a href="/" class="active">Home</a>
+      <a href="/movies.html">Movies</a>
+    </div>
+    <div class="nav-auth flex gap-1" id="nav-auth"></div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span>🎥</span> Now Showing & Coming Soon
+      </div>
+      <h1>Book Your <span>Perfect</span> Movie Night</h1>
+      <p>Discover the latest blockbusters, pick your ideal seats, and enjoy the magic of cinema — all in one place.</p>
+      <div class="hero-actions">
+        <a href="/movies.html" class="btn btn-primary btn-lg">Browse Movies</a>
+        <button class="btn btn-outline btn-lg" id="hero-login-btn">Sign In</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Quick Search -->
+<div class="container">
+  <div class="search-section">
+    <div class="search-row">
+      <div class="search-field" style="flex:2">
+        <label>Search movie</label>
+        <input class="input" id="qs-search" placeholder="e.g. Galactic Odyssey…" />
+      </div>
+      <div class="search-field">
+        <label>Genre</label>
+        <select class="select" id="qs-genre"><option value="">All Genres</option></select>
+      </div>
+      <div class="search-field">
+        <label>Date</label>
+        <input class="input" type="date" id="qs-date" />
+      </div>
+      <button class="btn btn-primary" id="qs-btn">Search</button>
+    </div>
+  </div>
+</div>
+
+<!-- Featured Movies -->
+<section class="section">
+  <div class="container">
+    <div class="flex-between mb-3">
+      <h2>Now Showing</h2>
+      <a href="/movies.html" class="btn btn-outline btn-sm">View All →</a>
+    </div>
+    <div class="grid-3" id="movies-grid">
+      <div class="loading-center"><div class="loader"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <p>🎬 CineBook &copy; 2024 — Your Ultimate Movie Booking Experience</p>
+  </div>
+</footer>
+
+<!-- Auth Modal -->
+<div class="modal-overlay" id="auth-modal">
+  <div class="modal modal-wrap">
+    <button class="modal-close" id="modal-close-btn">×</button>
+    <h2 id="auth-title">Welcome Back</h2>
+    <div id="auth-form-container">
+      <!-- Filled by JS -->
+    </div>
+    <div class="modal-footer" id="auth-footer"></div>
+  </div>
+</div>
+
+<script src="/js/api.js"></script>
+<script src="/js/home.js"></script>
+</body>
+</html>

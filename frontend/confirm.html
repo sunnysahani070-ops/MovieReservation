@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Confirm Booking — CineBook</title>
+  <meta name="description" content="Review and pay for your movie reservation." />
+  <link rel="stylesheet" href="/css/style.css" />
+  <!-- Stripe.js -->
+  <script src="https://js.stripe.com/v3/"></script>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container flex-between">
+    <a href="/" class="nav-logo">🎬 CineBook</a>
+    <div class="nav-links"><a href="/">Home</a><a href="/movies.html">Movies</a></div>
+    <div class="nav-auth flex gap-1" id="nav-auth"></div>
+  </div>
+</nav>
+
+<div style="padding-top:68px"></div>
+
+<div class="container section" style="max-width:640px;margin:0 auto">
+  <h1 style="margin-bottom:2rem">Confirm Booking</h1>
+  <div id="confirm-content">
+    <div class="loading-center"><div class="loader"></div></div>
+  </div>
+</div>
+
+<footer class="footer"><div class="container"><p>🎬 CineBook &copy; 2024</p></div></footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/confirm.js"></script>
+</body>
+</html>

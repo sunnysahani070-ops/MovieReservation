@@ -1,0 +1,13 @@
+{
+  "name": "movie-reservation-backend",
+  "version": "1.0.0",
+  "description": "Movie Reservation System — REST API",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev":   "nodemon src/app.js"
+  },
+  "keywords": ["movies", "reservation", "express", "mysql"],
+  "author": "",
+  "license": "MIT"
+}
